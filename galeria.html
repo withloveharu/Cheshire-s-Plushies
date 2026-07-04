@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria de pelúcias raras — Cheshire's Plushies">
+  <title>Galeria — Cheshire's Plushies</title>
+
+  <link rel="icon" type="image/png" href="img/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages/galeria.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <a href="index.html" class="logo">Cheshire's <span>Plushies</span></a>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="rank.html">Ranking</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="carrinho.html">🛒 Carrinho</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ===== GALERIA ===== -->
+    <section class="galeria">
+      <div class="container">
+
+        <h1 class="section-titulo" data-aos="fade-up">Galeria de Pelúcias</h1>
+        <p class="section-subtitulo" data-aos="fade-up">Clique em qualquer imagem para ver em detalhes</p>
+
+        <div class="galeria-grid">
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="100">
+            <img src="img/produtos/produto1.jpg" alt="Dragão Místico">
+            <div class="galeria-overlay">
+              <span>Dragão Místico</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="200">
+            <img src="img/produtos/produto2.jpg" alt="Unicórnio Estelar">
+            <div class="galeria-overlay">
+              <span>Unicórnio Estelar</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="300">
+            <img src="img/produtos/produto3.jpg" alt="Raposa da Lua">
+            <div class="galeria-overlay">
+              <span>Raposa da Lua</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="100">
+            <img src="img/produtos/produto4.jpg" alt="Gato de Cheshire">
+            <div class="galeria-overlay">
+              <span>Gato de Cheshire</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="200">
+            <img src="img/produtos/produto5.jpg" alt="Dragão Lunar">
+            <div class="galeria-overlay">
+              <span>Dragão Lunar</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="300">
+            <img src="img/produtos/produto6.jpg" alt="Coelho Estelar">
+            <div class="galeria-overlay">
+              <span>Coelho Estelar</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="100">
+            <img src="img/galeria/galeria1.jpg" alt="Coleção Especial">
+            <div class="galeria-overlay">
+              <span>Coleção Especial</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="200">
+            <img src="img/galeria/galeria2.jpg" alt="Edição Limitada">
+            <div class="galeria-overlay">
+              <span>Edição Limitada</span>
+            </div>
+          </div>
+
+          <div class="galeria-item" data-aos="fade-up" data-aos-delay="300">
+            <img src="img/galeria/galeria3.jpg" alt="Pelúcias Raras">
+            <div class="galeria-overlay">
+              <span>Pelúcias Raras</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-fechar" id="lightbox-fechar">✕</button>
+      <button class="lightbox-prev" id="lightbox-prev">❮</button>
+      <button class="lightbox-next" id="lightbox-next">❯</button>
+      <div class="lightbox-conteudo">
+        <img src="" alt="" id="lightbox-img">
+        <p id="lightbox-legenda"></p>
+      </div>
+    </div>
+    <div class="lightbox-overlay" id="lightbox-overlay"></div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Cheshire's Plushies</h3>
+        <p>Pelúcias raras e mágicas para colecionadores apaixonados.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="rank.html">Ranking</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>contato@cheshiresplushies.com</p>
+        <p>Segunda a Sexta, 9h às 18h</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Cheshire's Plushies. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages/galeria.js"></script>
+
+</body>
+</html>
